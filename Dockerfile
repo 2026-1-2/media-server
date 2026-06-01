@@ -13,5 +13,5 @@ COPY mediamtx-template.yml /app/mediamtx-template.yml
 COPY setup.sh /app/setup.sh
 RUN chmod +x /app/mediamtx
 RUN chmod +x /app/setup.sh
-EXPOSE 8554 8889 8189/tcp 8189/udp
+EXPOSE 8554 8889 8189/tcp 8189/udp 9997
 ENTRYPOINT [ "/app/setup.sh" ]
