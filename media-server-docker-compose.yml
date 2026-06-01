@@ -1,5 +1,5 @@
 services:
-  video-recorder:
+  media-server:
     container_name: ${MEDIA_SERVER_CONT_NAME}
     image: ${MEDIA_SERVER_IMG_NAME}
     restart: unless-stopped
