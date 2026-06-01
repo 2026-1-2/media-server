@@ -8,7 +8,8 @@ logDestinations: [stdout, file]
 logStructured: false
 logFile: /app/logs/mediamtx.log
 
-api: false
+api: true
+apiAddress: :9997
 metrics: false
 pprof: false
 playback: false
