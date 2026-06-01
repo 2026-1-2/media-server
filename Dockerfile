@@ -9,7 +9,7 @@ FROM alpine:3.19
 WORKDIR /app
 RUN apk add --no-cache tzdata ca-certificates
 COPY --from=builder /build/mediamtx /app/mediamtx
-COPY mediamtx.yml /app/mediamtx.yml
+COPY mediamtx-template.yml /app/mediamtx-template.yml
 COPY setup.sh /app/setup.sh
 RUN chmod +x /app/mediamtx
 RUN chmod +x /app/setup.sh
