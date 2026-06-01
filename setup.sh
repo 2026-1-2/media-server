@@ -4,7 +4,7 @@ CONF_DIR="/app/cam_conf"
 YML_ORIG_FILE="/app/mediamtx-template.yml"
 YML_FILE="/app/mediamtx.yml"
 
-if [ -f ${YML_FILE} ]; then
+if [ ! -s "$YML_FILE" ]; then
     exec /app/mediamtx "$YML_FILE"
 fi
 
