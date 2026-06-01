@@ -8,7 +8,7 @@ if [ -s "$YML_FILE" ]; then
     exec /app/mediamtx "$YML_FILE"
 fi
 
-cp "$YML_ORIG_FILE" "$YML_FILE"
+cat "$YML_ORIG_FILE" > "$YML_FILE"
 
 if [ -d "$CONF_DIR" ] && ls "$CONF_DIR"/*.conf 1> /dev/null 2>&1; then
     for conf_file in "$CONF_DIR"/*.conf; do
