@@ -25,7 +25,9 @@ rm example.conf
 - password: 카메라 접근을 위한 계정의 비밀번호 / 카메라 관리 페이지에서 설정한 값을 입력하십시오.
   
 ## MediaMTX 환경설정
-- mediaMTX 공식 Repository의 mediamtx.yml 파일을 참고하시기 바랍니다.
+- 컨테이너 빌드 전 mediaMTX 설정을 변경하려는 경우, mediamtx-template.yml 파일을 수정한 뒤 컨테이너를 빌드하셔야 합니다.
+- 컨테이너 실행 이후 mediaMTX 설정을 변경하려는 경우, mediamtx.yml 파일을 수정한 뒤 컨테이너를 재시작하세요.
+- 구체적인 셋팅값은 mediaMTX 공식 Repository의 mediamtx.yml 파일을 참고하시기 바랍니다.
 - https://github.com/bluenviron/mediamtx/blob/main/mediamtx.yml 
  
 ## 환경변수 작성 (컨테이너로 배포하는 경우)
@@ -37,7 +39,8 @@ rm example.conf
 - MEDIA_SERVER_IMG_NAME: 컨테이너 이미지 이름(경로) / Image 빌드 시 사용하였던 container-name과 tag 사용 (e.g. media-server:latest)
 - HOST_EXT_IP: Host 서버의 External IP
 - MEDIA_SERVER_LOG_PATH_ROOT: 본 프로그램의 로그 저장 경로
-- MEDIA_SERVER_CONF_PATH_ROOT: 본 프로그램의 설정 파일(mediaMTX.yml) 경로 // mediamtx.yml 파일을 입력해야 합니다. (DIR/mediamtx.yml)
+- MEDIA_SERVER_CONF_TEMPLATE_PATH: mediaMTX Template Setting file 경로 / Docker 이미지 빌드 전 mediaMTX 설정을 변경하려는 경우, mediamtx-template.yml 파일을 변경하시고 Build & Execute 하셔야 합니다.
+- MEDIA_SERVER_CONF_PATH_ROOT: mediaMTX 컨테이너가 실행되면서 변경된(카메라 추가된 경우) 설정 파일 경로 / mediaMTX 실행 이후 설정을 변경하려는 경우, mediamtx.yml 파일을 변경하셔야 합니다.
 - CAMERA_CONF_PATH_ROOT: 카메라 설정 파일 경로
 
 ## Docker Image 빌드
