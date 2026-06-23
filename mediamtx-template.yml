@@ -2,7 +2,6 @@
 # To check original setting, See mediaMTX original configuration file in URL below.
 # https://github.com/bluenviron/mediamtx/blob/main/mediamtx.yml
 
-
 logLevel: info
 logDestinations: [stdout, file]
 logStructured: false
